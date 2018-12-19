@@ -1,5 +1,5 @@
 Login:
-![loginmocap](https://imgur.com/wLKIjgs)
+![loginmocap](https://i.imgur.com/wLKIjgs.png)
 Register:
 ![register](https://imgur.com/wLKIjgs)
 Main view:
